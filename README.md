@@ -8,9 +8,9 @@
 
 ## Projektinformationen (DE)
 
-**Version:** Devanāgarī-Trainer 1.0  
+**Version:** Devanāgarī-Trainer 4.9.2  
 **Konzeption:** Thomas Kintaert (Institut für Südasien-, Tibet- und Buddhismuskunde [ISTB], Universität Wien)  
-**Erstellungszeitraum:** November 2025 – Mai 2026
+**Erstellungszeitraum:** November 2025 – Dezember 2026
 
 ### Technische Umsetzung
 Diese Anwendung wurde im dialogischen Prozess mit Künstlicher Intelligenz entwickelt. Die Programmierung wurde durch den Einsatz der Google-Gemini-Modelle 2.5 und 3 (Flash und Pro, inkl. der Gemini-Funktion Canvas) ermöglicht. 
@@ -31,9 +31,9 @@ CC BY-NC-SA 4.0.
 
 ## Project Information (EN)
 
-**Version:** Devanāgarī-Trainer 1.0  
+**Version:** Devanāgarī Trainer 4.9.2  
 **Conceptualization:** Thomas Kintaert (Department of South Asian, Tibetan and Buddhist Studies, University of Vienna)  
-**Creation period:** November 2025 – May 2026
+**Creation period:** November 2025 – December 2026
 
 ### Technical implementation
 This application was developed in a dialogic process with Artificial Intelligence. Programming was made possible through the use of Google Gemini models 2.5 and 3 (Flash and Pro, including the Gemini Canvas feature).
